@@ -7,7 +7,7 @@ namespace: mosquitto
 
 images:
   - name: eclipse-mosquitto
-    newTag: 2.0.18
+    newTag: 2.0.23
 
 patches:
 ## ConfigMaps 
