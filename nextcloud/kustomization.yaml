@@ -12,7 +12,7 @@ resources:
 
 images:
   - name: nextcloud
-    newTag: 30.0.0-apache
+    newTag: 30.0.17-apache
   - name: redis
     newTag: 7.4.0-alpine3.20
   - name: mariadb
