@@ -14,7 +14,7 @@ images:
   - name: nextcloud
     newTag: 30.0.0-apache
   - name: redis
-    newTag: 7.4.0-alpine3.20
+    newTag: 7.4.1-alpine3.20
   - name: mariadb
     newTag: lts-noble  # For lts-noble, imagePullPolicy has been set to Always
 
